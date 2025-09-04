@@ -1,0 +1,1 @@
+//# sourceMappingURL=IEntidadRepository.js.map
